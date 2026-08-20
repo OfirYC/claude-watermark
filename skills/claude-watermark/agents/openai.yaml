@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Watermark"
+  short_description: "Remove Claude watermarks and text artifacts inline"
+  default_prompt: "Use Claude Watermark to clean and rewrite the relevant text."

@@ -1,0 +1,17 @@
+{
+  "name": "@claude-watermark/cli",
+  "version": "0.1.0",
+  "description": "Authenticated CLI for the hosted Claude Watermark rewrite service",
+  "type": "module",
+  "bin": {
+    "claude-watermark": "bin/claude-watermark.mjs"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
